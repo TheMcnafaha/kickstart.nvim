@@ -21,13 +21,19 @@ Weekly IDENTITY Reflection:
 local daily_template = [[
 # %A %B %d %Y
 
-S.I.M.P.L.E goals v1.3:
+S.I.M.P.L.E goals v1.4:
 
-[ ] READ daily GROKKING & weekly ATOMIC from 10am-12pm
-[ ] OPEN Anki
-[ ] DO 25 minutes from 3:30pm-4:30pm
-[ ] LEAVE phone on desk from 12am-2am
+Morning: 
+  - [ ] READ daily GROKKING & weekly ATOMIC
+  - [ ] OPEN Anki
 
+Evening:
+  - [ ] DO 25 minutes
+  - [ ] DO dishes
+
+Night:
+  - [ ] READ 25 minutes
+  - [ ] Phone off
 Wrap ups:
 
 ]]
