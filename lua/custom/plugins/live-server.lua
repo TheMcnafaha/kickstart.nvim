@@ -1,10 +1,11 @@
 -- File: lua/custom/plugins/autopairs.lua
+--require('lazy').setup {
 
 return {
-	"barrett-ruth/live-server.nvim",
-	-- Optional dependency
-	dependencies = { 'hrsh7th/nvim-cmp' },
-	config = function()
-		require('live-server').setup()
-	end,
+  'ngtuonghy/live-server-nvim',
+  event = 'VeryLazy',
+  build = ':LiveServerInstall',
+  config = function()
+    require('live-server-nvim').setup {}
+  end,
 }

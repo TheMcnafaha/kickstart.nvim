@@ -404,6 +404,7 @@ require('lazy').setup({
         automatic_installation = false,
         handlers = {
           function(server_name)
+            print 'help me'
             local server = servers[server_name] or {}
             -- This handles overriding only values explicitly passed
             -- by the server configuration above. Useful when disabling
@@ -738,3 +739,11 @@ require('lazy').setup({
     },
   },
 })
+
+vim.lsp.config['tailwindcss'] = {
+  settings = {
+    tailwindCSS = {
+      classFunctions = { 'useToggleClass' },
+    },
+  },
+}
