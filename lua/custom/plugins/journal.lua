@@ -9,39 +9,15 @@ Weekly GOAL Reflection:
 
 3) What have I learned? 
 
-Weekly IDENTITY Reflection:
-
-1) What is the reason behind me existing the previous week?
-
-2) How did I upkeep my integrity this week?
-
-3) How I increase my goals for next week?
 
 ]]
 local daily_template = [[
 # %A %B %d %Y
 
-S.I.M.P.L.E goals v1.4:
+What do I want to do accomplish today?
 
-Morning: 
-  - [ ] READ daily GROKKING & weekly ATOMIC
-  - [ ] OPEN Anki
+Overview:
 
-Evening:
-  - [ ] DO 25 minutes
-  - [ ] DO dishes
-
-Night:
-  - [ ] READ 25 minutes
-  - [ ] Phone off
-Wrap ups:
-
-]]
-local one_month_challenge = [[
-
-30 DAY CHALLENGE: BECOME A CLEAN AND ORGANIZED PERSON
-
-[ ] Pick something up from the floor
 ]]
 return {
   'jakobkhansen/journal.nvim',
@@ -63,7 +39,7 @@ return {
         entries = {
           day = {
             format = '%Y/%m-%B/daily/%d-%A', -- Format of the journal entry in the filesystem.
-            template = daily_template .. one_month_challenge, -- Optional. Template used when creating a new journal entry
+            template = daily_template, -- Optional. Template used when creating a new journal entry
             frequency = { day = 1 }, -- Optional. The frequency of the journal entry. Used for `:Journal next`, `:Journal -2` etc
           },
           week = {
