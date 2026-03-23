@@ -432,6 +432,11 @@ require('lazy').setup({
       },
     },
     opts = {
+      formatters = {
+        gotmplfmt = {
+          command = '/usr/bin/gotmplfmt',
+        },
+      },
       notify_on_error = true,
       format_on_save = function(bufnr)
         -- Disable "format_on_save lsp_fallback" for languages that don't
@@ -442,7 +447,7 @@ require('lazy').setup({
           return nil
         else
           return {
-            timeout_ms = 500,
+            timeout_ms = 5000,
             lsp_format = 'fallback',
           }
         end
@@ -456,6 +461,7 @@ require('lazy').setup({
         javascript = { 'prettierd', 'prettier', stop_after_first = true },
         typescript = { 'prettierd', 'prettier', stop_after_first = true },
         typescriptreact = { 'prettierd', 'prettier', stop_after_first = true },
+        gotmpl = { 'gotmplfmt', stop_after_first = true },
       },
     },
   },
