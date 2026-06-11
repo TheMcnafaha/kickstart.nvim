@@ -40,8 +40,7 @@ What is Kickstart?
     - :help lua-guide
     - (or HTML version): https://neovim.io/doc/user/lua-guide.html
 --]]
-require 'editor.config'
-require 'editor.pack'
+require 'editor'
 require 'plugins'
 
 -- The line beneath this is called `modeline`. See `:help modeline`
