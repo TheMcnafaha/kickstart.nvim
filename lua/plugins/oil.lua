@@ -13,9 +13,5 @@ do
       show_hidden = true,
     },
   }
-
-  vim.keymap.set({ 'n', 'v' }, '<leader>f', function()
-    require('conform').format { async = true }
-  end, { desc = '[F]ormat buffer' })
 end
 vim.keymap.set('n', '<leader>o', '<Cmd>Oil<CR>', { desc = 'Open dir TUI' })
