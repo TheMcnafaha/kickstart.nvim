@@ -140,6 +140,8 @@ do
   --
   -- If you want to see what colorschemes are already installed, you can use `:Telescope colorscheme`.
   vim.pack.add { gh 'bluz71/vim-moonfly-colors' }
+  vim.pack.add { gh 'oskarnurm/koda.nvim' }
+  vim.pack.add { gh 'kungfusheep/mfd.nvim' }
   ---@diagnostic disable-next-line: missing-fields
   -- TODO: MESS AROUND WITH THEME SETUP, TRY TRANSPARENT BG MAYBE???
 
