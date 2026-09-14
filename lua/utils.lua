@@ -6,4 +6,8 @@ local utils = {}
 function utils.gh(repo)
   return 'https://github.com/' .. repo
 end
+function utils.onPC()
+  local device = os.getenv 'device'
+  return device == 'pc'
+end
 return utils

@@ -40,8 +40,22 @@ What is Kickstart?
     - :help lua-guide
     - (or HTML version): https://neovim.io/doc/user/lua-guide.html
 --]]
+local gh = require('utils').gh
+local pc = require('utils').onPC()
+if pc then
 require 'editor'
 require 'plugins'
+else
+-- mininal setup, currently termuxmaxxing
+require("editor.config")
+vim.pack.add { gh 'bluz71/vim-moonfly-colors' }
+vim.cmd.colorscheme 'moonfly'
+require("plugins.telescope")
+require("plugins.zk")
+require("plugins.oil")
+require("plugins.which-key")
+
+end
 
 -- The line beneath this is called `modeline`. See `:help modeline`
 -- vim: ts=2 sts=2 sw=2 et
